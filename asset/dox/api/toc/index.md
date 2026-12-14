@@ -15,7 +15,7 @@ Key capabilities:
 - **Macro-based lifecycle management**: `mulle_buffer_do` and friends ensure automatic initialization/cleanup.
 - **`mulle_flushablebuffer`**: A stream-like output variant that flushes long output to a sink (fwrite-like callback) to keep memory bounded.
 
-This library is a foundational component of `mulle-core` and is a dependency of many other mulle data-structure libraries (`mulle-data`, object/container libraries). Its public API is version `5.2.1` (`MULLE__BUFFER_VERSION`).
+This library is a foundational component of `mulle-core` and is a dependency of many other mulle data-structure libraries (`mulle-data`, object/container libraries). Its public API is version `5.2.2` (`MULLE__BUFFER_VERSION`).
 
 ## 2. Key Concepts & Design Philosophy
 
